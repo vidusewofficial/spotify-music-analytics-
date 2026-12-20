@@ -10,12 +10,14 @@ exploratory analysis, a popularity classifier and an interactive Streamlit dashb
 
 | | |
 |---|---|
-| **GitHub repository** | `https://github.com/<your-username>/<your-repo>` *(add after creating the repository)* |
-| **Live dashboard** | `https://<your-app-name>.streamlit.app` *(add after deploying)* |
+| **GitHub repository** | https://github.com/vidusewofficial/spotify-music-analytics- |
+| **Live dashboard** | https://spotify-music-analytics-vidusew.streamlit.app/|
 | **Author** | Vidushi Sewnika, Data Science Student |
 
 > Not affiliated with, sponsored or endorsed by Spotify. "Spotify" is used only to
 > describe the data source.
+
+
 
 ![Dashboard overview](docs/screenshots/01_overview.png)
 
