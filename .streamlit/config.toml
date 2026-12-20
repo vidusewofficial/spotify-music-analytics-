@@ -1,0 +1,39 @@
+# Streamlit configuration (used locally and on Streamlit Community Cloud).
+# Dark theme with green accents, inspired by music-streaming apps but using
+# the project's own colours (no official Spotify branding).
+
+[theme]
+base = "dark"
+primaryColor = "#1E9E58"
+backgroundColor = "#0B0F14"
+secondaryBackgroundColor = "#151B23"
+textColor = "#E6EDF3"
+borderColor = "#253040"
+linkColor = "#2BD574"
+greenColor = "#2BD574"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+baseRadius = "10px"
+metricValueFontWeight = 700
+headingFontSizes = ["2.5rem", "1.6rem", "1.15rem", "1rem", "0.9rem", "0.8rem"]
+chartCategoricalColors = ["#338CED", "#E76624", "#00A888", "#D28E05", "#E24D8B", "#0AAC23", "#9887EF", "#EB6263"]
+dataframeHeaderBackgroundColor = "#151B23"
+paddingTop = "1.5rem"
+
+[theme.sidebar]
+backgroundColor = "#080B0F"
+secondaryBackgroundColor = "#151B23"
+textColor = "#E6EDF3"
+borderColor = "#253040"
+primaryColor = "#1E9E58"
+linkColor = "#2BD574"
+codeBackgroundColor = "#151B23"
+codeTextColor = "#E6EDF3"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+
+[server]
+runOnSave = false
